@@ -29,6 +29,9 @@ Suggested elements:
 Chinese handwritten labels:
 {标注词1} / {标注词2} / {标注词3} / {标注词4} / {可选标注词5}
 
+Signature:
+Add a tiny handwritten signature "栋哥小黑" in the bottom-right blank space. Keep it subtle and light; it must not overlap any subject, label, path, arrow, frame, or 小黑.
+
 Color use:
 Black for main line art and 小黑. Orange for main flow/path/arrows. Red only for key warnings/problems/results. Blue only for secondary notes or feedback/system state.
 
